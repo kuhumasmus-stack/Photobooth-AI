@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Fall Studio Photobooth",
+  "description": "A creative photobooth application to capture, design, and download custom photo layouts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
